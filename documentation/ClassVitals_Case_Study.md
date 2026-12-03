@@ -3,7 +3,7 @@
 > **Project type:** Embedded systems / smart classroom monitoring  
 > **Platform:** Arduino Uno R3 (ATmega328P)  
 > **Core functions:** RFID-based student entry/exit tracking, room-occupancy gating, environmental sensing, and automatic output control  
-> **Repository:** [chetanvhsk-wq/ClassVitals](https://github.com/chetanvhsk-wq/ClassVitals)  
+> **Repository:** [chetanvenugopala/ClassVitals](https://github.com/chetanvenugopala/ClassVitals)  
 > **Primary implementation reviewed:** `ClassVitals.ino` and `README.md` on the `main` branch  
 > **Prepared:** 19 November 2026
 
@@ -429,12 +429,12 @@ The prototype is suitable as an educational demonstration of microcontroller pro
 ## 18. References and Project Materials
 
 ### Repository materials
-- [ClassVitals repository](https://github.com/chetanvhsk-wq/ClassVitals)
-- [Firmware — ClassVitals.ino](https://github.com/chetanvhsk-wq/ClassVitals/blob/main/ClassVitals.ino)
-- [Project README](https://github.com/chetanvhsk-wq/ClassVitals/blob/main/README.md)
-- [Project report PDF in repository](https://github.com/chetanvhsk-wq/ClassVitals/blob/main/documentation/ClassVitals_Report_Final_v8.pdf)
-- [Project presentation in repository](https://github.com/chetanvhsk-wq/ClassVitals/blob/main/documentation/ClassVitals_Presentation%20main.pptx)
-- [Wiring plan image](https://github.com/chetanvhsk-wq/ClassVitals/tree/main/documentation/img)
+- [ClassVitals repository](https://github.com/chetanvenugopala/ClassVitals)
+- [Firmware — ClassVitals.ino](https://github.com/chetanvenugopala/ClassVitals/blob/main/ClassVitals.ino)
+- [Project README](https://github.com/chetanvenugopala/ClassVitals/blob/main/README.md)
+- [Project report PDF in repository](https://github.com/chetanvenugopala/ClassVitals/blob/main/documentation/ClassVitals_Report_Final_v8.pdf)
+- [Project presentation in repository](https://github.com/chetanvenugopala/ClassVitals/blob/main/documentation/ClassVitals_Presentation%20main.pptx)
+- [Wiring plan image](https://github.com/chetanvenugopala/ClassVitals/tree/main/documentation/img)
 
 ### Technical references to consult
 - MFRC522 / MIFARE reader datasheet and module documentation.
